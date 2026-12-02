@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sign in or create an account at AZM menswear store.">
+  <title>AZM | Account</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <a href="index.html" class="logo">
+      <img src="images/logo.jpg" alt="AZM logo">
+      <span>AZM</span>
+    </a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="products.html">Products</a>
+      <a href="contact.html">Contact</a>
+      <a href="account.html">Account</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h1>Sign In</h1>
+      <p>Access your AZM account to view saved items and order details.</p>
+
+      <form action="#" method="post">
+        <div class="form-group">
+          <label for="loginEmail">Email</label>
+          <input type="email" id="loginEmail" name="loginEmail" required>
+        </div>
+
+        <div class="form-group">
+          <label for="loginPassword">Password</label>
+          <input type="password" id="loginPassword" name="loginPassword" required>
+        </div>
+
+        <button type="submit" class="btn">Log In</button>
+      </form>
+    </section>
+
+    <section>
+      <h2>Create Account</h2>
+      <p>New to AZM? Sign up below for a member profile.</p>
+
+      <form action="#" method="post">
+        <div class="form-group">
+          <label for="signupName">Full Name</label>
+          <input type="text" id="signupName" name="signupName" required>
+        </div>
+
+        <div class="form-group">
+          <label for="signupEmail">Email</label>
+          <input type="email" id="signupEmail" name="signupEmail" required>
+        </div>
+
+        <div class="form-group">
+          <label for="signupPassword">Password</label>
+          <input type="password" id="signupPassword" name="signupPassword" required>
+        </div>
+
+        <div class="form-group">
+          <label for="preferredSize">Preferred Size</label>
+          <select id="preferredSize" name="preferredSize">
+            <option value="">-- Select size --</option>
+            <option value="S">S</option>
+            <option value="M">M</option>
+            <option value="L">L</option>
+            <option value="XL">XL</option>
+          </select>
+        </div>
+
+        <button type="submit" class="btn">Sign Up</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 AZM Menswear. All rights reserved.</p>
+  </footer>
+</body>
+</html>
