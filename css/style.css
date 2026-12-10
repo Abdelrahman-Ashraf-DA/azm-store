@@ -174,7 +174,10 @@ button.btn {
 }
 
 footer {
+  background-color: var(--surface);
+  color: var(--text);
   text-align: center;
-  padding: 16px;
-  color: var(--muted);
+  padding: 18px 16px;
+  margin-top: 24px;
+  font-weight: bold;
 }
